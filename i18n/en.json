@@ -1,0 +1,331 @@
+{
+  "source": [
+    [
+      "\"終了\"",
+      "\"Ended\""
+    ],
+    [
+      "\"待機中\"",
+      "\"Idle\""
+    ],
+    [
+      "\"作業中\"",
+      "\"Working\""
+    ],
+    [
+      "\"確認待ち\"",
+      "\"Needs you\""
+    ],
+    [
+      "\"完了\"",
+      "\"Done\""
+    ],
+    [
+      "\"エラー\"",
+      "\"Error\""
+    ],
+    [
+      "\"完了！\"",
+      "\"Done!\""
+    ],
+    [
+      "\"更新 たった今\"",
+      "\"Just now\""
+    ],
+    [
+      "\"サブタスク実行\"",
+      "\"Running subtask\""
+    ],
+    [
+      "\"回答待ち\"",
+      "\"Waiting for answer\""
+    ],
+    [
+      "\"コマンド実行\"",
+      "\"Running command\""
+    ],
+    [
+      "\"ファイル編集\"",
+      "\"Editing file\""
+    ],
+    [
+      "\"計画を作成\"",
+      "\"Making a plan\""
+    ],
+    [
+      "\"計画の確認待ち\"",
+      "\"Plan needs review\""
+    ],
+    [
+      "\"ファイル検索\"",
+      "\"Finding files\""
+    ],
+    [
+      "\"コード検索\"",
+      "\"Searching code\""
+    ],
+    [
+      "\"Notebook編集\"",
+      "\"Editing notebook\""
+    ],
+    [
+      "\"ファイル確認\"",
+      "\"Reading file\""
+    ],
+    [
+      "\"スキル実行\"",
+      "\"Running skill\""
+    ],
+    [
+      "\"タスク整理\"",
+      "\"Organizing tasks\""
+    ],
+    [
+      "\"Web確認\"",
+      "\"Reading web page\""
+    ],
+    [
+      "\"Web検索\"",
+      "\"Searching web\""
+    ],
+    [
+      "\"ファイル作成\"",
+      "\"Creating file\""
+    ],
+    [
+      "\"処理中\"",
+      "\"Processing\""
+    ],
+    [
+      "\"MCPツール\"",
+      "\"MCP tool\""
+    ],
+    [
+      "\"確認済み\"",
+      "\"Checked\""
+    ],
+    [
+      "\"返信を確認してください\"",
+      "\"Reply ready\""
+    ],
+    [
+      "\"回答してください\"",
+      "\"Please answer\""
+    ],
+    [
+      "\"セッション開始\"",
+      "\"Session started\""
+    ],
+    [
+      "\"考えています\"",
+      "\"Thinking\""
+    ],
+    [
+      "\"処理を継続中\"",
+      "\"Still working\""
+    ],
+    [
+      "\"認証完了\"",
+      "\"Signed in\""
+    ],
+    [
+      "\"許可待ち\"",
+      "\"Needs permission\""
+    ],
+    [
+      "\"入力待ち\"",
+      "\"Needs input\""
+    ],
+    [
+      "\"応答を完了できませんでした\"",
+      "\"Reply failed\""
+    ],
+    [
+      "\"セッション終了\"",
+      "\"Session ended\""
+    ],
+    [
+      "\"確認待ちはありません\"",
+      "\"Nothing waiting\""
+    ],
+    [
+      "\"新しい返信なし\"",
+      "\"No new replies\""
+    ],
+    [
+      "\"待ちなし\"",
+      "\"All clear\""
+    ],
+    [
+      "\"タスク\"",
+      "\"Task\""
+    ],
+    [
+      "\"表示なし\"",
+      "\"No task\""
+    ],
+    [
+      "\"実行中セッションなし\"",
+      "\"No active session\""
+    ],
+    [
+      "\"空き\"",
+      "\"Empty\""
+    ],
+    [
+      "\"応答を作成中\"",
+      "\"Writing reply\""
+    ],
+    [
+      "\"応答が中断しました\"",
+      "\"Reply interrupted\""
+    ],
+    [
+      "\"Codexタスク\"",
+      "\"Codex task\""
+    ],
+    [
+      "`更新 ${seconds}秒前`",
+      "`${seconds} sec ago`"
+    ],
+    [
+      "`更新 ${minutes}分前`",
+      "`${minutes} min ago`"
+    ],
+    [
+      "`更新 ${hours}時間前`",
+      "`${hours} hr ago`"
+    ],
+    [
+      "`更新 ${Math.floor(hours / 24)}日前`",
+      "`${Math.floor(hours / 24)}d ago`"
+    ],
+    [
+      ">完了あり</text>",
+      ">Done</text>"
+    ],
+    [
+      ">完了！</text>",
+      ">Done!</text>"
+    ],
+    [
+      "`許可: ${",
+      "`Allow: ${"
+    ],
+    [
+      "}でエラー`",
+      "} failed`"
+    ],
+    [
+      "`作業中 ${",
+      "`Working ${"
+    ],
+    [
+      "`確認待ち ${",
+      "`Waiting ${"
+    ],
+    [
+      "`${active.length}件を監視中`",
+      "`Watching ${active.length}`"
+    ],
+    [
+      "x=\"82\" y=\"68\" text-anchor=\"middle\" fill=\"${ATTENTION_TEXT_COLOR}\" font-size=\"20\"",
+      "x=\"88\" y=\"68\" text-anchor=\"middle\" fill=\"${ATTENTION_TEXT_COLOR}\" font-size=\"17\""
+    ],
+    [
+      "x=\"82\" y=\"108\" text-anchor=\"middle\" fill=\"${WORKING_TEXT_COLOR}\" font-size=\"20\"",
+      "x=\"88\" y=\"108\" text-anchor=\"middle\" fill=\"${WORKING_TEXT_COLOR}\" font-size=\"17\""
+    ]
+  ],
+  "allowedSourceLines": [
+    "return /^(?:ok|okay|",
+    "return /[?？]"
+  ],
+  "images": [
+    [
+      ">待ちなし<",
+      ">All clear<"
+    ],
+    [
+      ">確認待ちは<",
+      ">Nothing<"
+    ],
+    [
+      ">ありません<",
+      ">waiting<"
+    ]
+  ],
+  "manifest": {
+    "description": "Shows Claude Code and Codex status, tasks that need you, and usage. Press a task key to open its app.",
+    "actions": {
+      "com.atsu.claude-code-status.claude": [
+        "Claude Code summary",
+        "Shows how many Claude Code tasks need you and how many are working."
+      ],
+      "com.atsu.claude-code-status.codex": [
+        "Codex summary",
+        "Shows how many Codex tasks need you and how many are working."
+      ],
+      "com.atsu.claude-code-status.usage-5h": [
+        "Claude 5-hour + Codex weekly usage",
+        "Shows Claude 5-hour and Codex weekly usage on one key."
+      ],
+      "com.atsu.claude-code-status.status": [
+        "AI Agent Status (old)",
+        "Kept for older versions. You can remove this action."
+      ],
+      "com.atsu.claude-code-status.session-1": [
+        "Task 1 (latest)",
+        "Shows the most recently updated task. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-2": [
+        "Task 2",
+        "Shows task number 2, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-3": [
+        "Task 3",
+        "Shows task number 3, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-4": [
+        "Task 4",
+        "Shows task number 4, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-5": [
+        "Task 5",
+        "Shows task number 5, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-6": [
+        "Task 6",
+        "Shows task number 6, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-7": [
+        "Task 7",
+        "Shows task number 7, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-8": [
+        "Task 8",
+        "Shows task number 8, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-9": [
+        "Task 9",
+        "Shows task number 9, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-10": [
+        "Task 10",
+        "Shows task number 10, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-11": [
+        "Task 11",
+        "Shows task number 11, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-12": [
+        "Task 12",
+        "Shows task number 12, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ],
+      "com.atsu.claude-code-status.session-13": [
+        "Task 13",
+        "Shows task number 13, counting from the most recently updated. Press to open its app. Hold to mark it done when it needs you."
+      ]
+    }
+  }
+}

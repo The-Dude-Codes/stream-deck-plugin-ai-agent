@@ -1,0 +1,32 @@
+name: Build English plugin
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Run the original tests
+        run: npm test
+      - name: Build the English version
+        run: node scripts/build-english.mjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: english-plugin
+          path: dist/*.streamDeckPlugin
+          if-no-files-found: error
