@@ -11,7 +11,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-latest
+    # Linux runners are far easier to get. The build only packages files, so it does not need a Mac.
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
