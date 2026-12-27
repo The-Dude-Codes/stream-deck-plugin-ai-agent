@@ -1,0 +1,16 @@
+{
+  "maxParallel": 2,
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "",
+      "phase": 1,
+      "requirements": ["R1"],
+      "files": [],
+      "dependsOn": [],
+      "size": "S",
+      "risk": "low",
+      "doneWhen": [""]
+    }
+  ]
+}

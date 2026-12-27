@@ -124,3 +124,23 @@ npm run preview
 - READMEの表示仕様、取得元、通信頻度、フォールバックは実装と一致させる。
 - 外部APIや第三者実装を参考にした場合はリンクと、採用した考え方を記載する。
 - 機密情報、ローカルの個人名、実セッション名、絶対パスを公開ドキュメントへ書かない。
+
+<!-- software-factory:start -->
+## Software factory
+
+- Larger work goes through the factory. See `factory/README.md`.
+- The run folder in `factory/runs/<run-id>/` is the source of truth. Commit it so other agents can see it.
+- Record a decision in the run's `decisions.md` when you choose between real options: what, why, what you rejected, who decided.
+- Only a person approves gates. Never run `factory.mjs approve` or edit `approvals.json`.
+- Never put customer data, patient data or credentials in prompts, tests or run files.
+- Check your work with `factory/check.sh quick` before saying it's done.
+
+### Rules for this fork
+
+These replace the rules above where they differ.
+
+- Write issues, pull requests, commits and run files in English.
+- Agents never merge pull requests or publish releases. The repo owner does.
+- Keep the original source in Japanese so upstream updates merge cleanly. Put English text in `i18n/en.json`.
+- Prefer new files over editing upstream files. Record a decision when you must edit one.
+<!-- software-factory:end -->
